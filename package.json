@@ -1,0 +1,6 @@
+{
+  "name":"digao-motoboys","private":true,"type":"module",
+  "scripts":{"build":"vite build"},
+  "dependencies":{"@netlify/database":"latest","@netlify/functions":"latest","@netlify/identity":"latest"},
+  "devDependencies":{"vite":"latest"}
+}
