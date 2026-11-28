@@ -106,7 +106,7 @@
   <script>
     function showForm(type){document.getElementById('chooser').style.display='none';document.querySelectorAll('.form-view').forEach(el=>el.classList.remove('active'));document.getElementById(type+'-form').classList.add('active');}
     function backToChoices(){document.querySelectorAll('.form-view').forEach(el=>el.classList.remove('active'));document.getElementById('chooser').style.display='block';}
-    function demoSubmit(event,type){event.preventDefault();const toast=document.getElementById('toast');toast.textContent='A interface está pronta. O acesso real será habilitado na próxima etapa.';toast.classList.add('show');window.setTimeout(()=>toast.classList.remove('show'),3800);}
+    function demoSubmit(event,type){event.preventDefault();window.location.href='dashboard.html';}
   </script>
 </body>
 </html>
